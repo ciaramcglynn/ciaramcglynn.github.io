@@ -1,0 +1,12 @@
+{% comment %}
+  Use this to add a chart or image to a post, with alt text and a caption:
+
+  {% include figure.html src="/images/posts/my-chart.png" alt="Describe what the chart shows" caption="What the reader should notice. Source: where the data came from." number="1" %}
+
+  Alt text is required for accessibility. If it is missing, a reminder appears under the image.
+{% endcomment %}
+<figure>
+  <img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy">
+  {% unless include.alt %}<span class="missing-alt">Add alt text to this image: describe what it shows.</span>{% endunless %}
+  {% if include.caption %}<figcaption>{% if include.number %}<strong>Figure {{ include.number }}.</strong> {% endif %}{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+</figure>

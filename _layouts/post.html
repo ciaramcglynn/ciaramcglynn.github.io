@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{% assign topic = site.data.topics | where: "name", page.topic | first %}
+<article>
+  <header class="post-header">
+    <div class="wrap">
+      <p class="breadcrumb">
+        <a href="{{ '/writing/' | relative_url }}">Writing</a>{% if page.topic %}<span class="sep" aria-hidden="true">/</span><span style="color: {{ topic.color | default: '#721F81' }}">{{ page.topic }}</span>{% endif %}
+      </p>
+      <h1>{{ page.title }}</h1>
+      {% if page.subtitle %}<p class="post-subtitle">{{ page.subtitle }}</p>{% endif %}
+      <p class="byline">By <strong>Ciara McGlynn</strong> &middot; <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+    </div>
+  </header>
+
+  <div class="post-body">
+    {% if page.summary %}
+    <section class="summary-box" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Summary</h2>
+      <ol>
+        {% for point in page.summary %}<li>{{ point | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endif %}
+
+    {{ content }}
+  </div>
+</article>
+
+{% if page.previous or page.next %}
+<nav class="post-nav" aria-label="More posts">
+  <div class="wrap">
+    {% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><span class="label">&larr; Previous</span><span class="title">{{ page.previous.title }}</span></a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span class="label">Next &rarr;</span><span class="title">{{ page.next.title }}</span></a>{% endif %}
+  </div>
+</nav>
+{% endif %}
+
+<div class="subscribe-band">
+  <div class="wrap">
+    <p>Get new posts by email.</p>
+    <a class="button" href="{{ site.substack }}">Subscribe on Substack</a>
+  </div>
+</div>

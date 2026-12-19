@@ -1,0 +1,68 @@
+# Site settings for ciaramcglynn.github.io
+# GitHub Pages reads this file and builds the site automatically.
+# After changing this file, it can take a few minutes for the live site to update.
+
+title: Ciara McGlynn
+description: >-
+  Ciara McGlynn, Ph.D., is an applied researcher at Portland State University's
+  Center for Public Service studying treatment courts, pretrial justice, reentry,
+  elections, and public service.
+url: "https://ciaramcglynn.github.io"
+baseurl: ""
+lang: en
+
+author:
+  name: Ciara McGlynn
+  email: cmcglynn@pdx.edu
+
+# Links shown in the Contact section of the homepage
+email: cmcglynn@pdx.edu
+substack: https://substack.com/@ciaramm
+profiles:
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/ciara-m-mcglynn
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=38deqkcAAAAJ&hl=en
+  - name: ORCID
+    url: https://orcid.org/0009-0005-6522-3971
+  - name: ResearchGate
+    url: https://www.researchgate.net/profile/Ciara-Mcglynn-5
+  - name: Bluesky
+    url: https://bsky.app/profile/ciaramcglynn.bsky.social
+  - name: Substack
+    url: https://substack.com/@ciaramm
+
+# Blog posts live at /writing/year/post-name/
+permalink: /writing/:year/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/headshot.jpg
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .gitignore
+  - _old-template

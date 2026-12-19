@@ -1,264 +1,168 @@
-<!DOCTYPE HTML>
-<!--
-	Stellar by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Ciara McGlynn</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	
-<style>
-        /* Desktop layout for intro photos */
-        .intro-images {
-            display: flex;
-            flex-direction: column;
-            gap: 0.75em;
-            width: 170px;
-            flex-shrink: 0;
-            align-items: center;
-            margin-left: 2.5em;
-            padding: 0.75em;
-            border: 2px solid rgba(144, 144, 144, 0.25);
-            border-radius: 10px;
-        }
-        .intro-images img {
-            width: 100%;
-            border-radius: 6px;
-            object-fit: cover;
-            aspect-ratio: 1/1;
-            margin-bottom: 0;
-        }
-
-        /* Mobile layout for intro photos (Screens smaller than 980px) */
-        @media screen and (max-width: 980px) {
-            #intro .spotlight {
-                flex-direction: column !important; 
-            }
-            #intro .content {
-                order: 2 !important; 
-            }
-            .intro-images {
-                order: 1 !important; 
-                margin: 0 auto 1.5em auto !important; 
-                flex-direction: row; 
-                width: 85%; /* Bumped up from 70% */
-                max-width: 320px; /* Increased from 280px to give them room to grow */
-                justify-content: center;
-            }
-            .intro-images img {
-                width: calc(50% - 0.375em); 
-            }
-        }
-    </style>
-
-</head>
-	<body class="is-preload">
-
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Header -->
-					<header id="header" class="alt">
-        <h1>Ciara McGlynn</h1>
-        <p>Senior Research Assistant at Portland State University<br />
-        Ph.D. Candidate at Washington State University</p>
-        
-        <ul class="actions special">
-            <li><a href="McGlynn_CV.pdf" class="button" target="_blank">Download Full CV (PDF)</a></li>
-        </ul>
-    </header>
-
-				<!-- Nav -->
-					<nav id="nav">
-    <ul>
-        <li><a href="#intro" class="active">Introduction</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#presentations">Presentations</a></li>
-        <li><a href="#teaching">Teaching</a></li>
-        <li><a href="#awards">Awards</a></li>
-    </ul>
-</nav>
-
-				<!-- Main -->
-					<div id="main">
-
-   <section id="intro" class="main">
-    <div class="spotlight">
-        <div class="content">
-            <header class="major">
-                <h2>Introduction</h2>
-            </header>
-            <p>I am an applied researcher focusing on criminal justice and the broader public sector. My work centers on mixed-methods research, program evaluation, and policy analysis to evaluate and improve local and state systems. Currently, I am a Senior Research Assistant at Portland State University’s Center for Public Service and am a PhD Candidate at Washington State University.</p>
-            
-            <p>I am based in Portland, Oregon, where I live with my dog, Whiskey. Having been present for every academic milestone from my Master’s program through my PhD, it feels only right to include him here.</p>
-        </div>
-        
-        <div class="intro-images">
-            <img src="images/headshot.jpg" alt="Professional Headshot" />
-            <img src="images/whiskey.jpg" alt="Ciara and Whiskey" />
-        </div>
+---
+layout: default
+section: home
+title: Ciara McGlynn
+---
+<section class="hero" aria-labelledby="name-heading">
+  <div class="wrap hero-main">
+    <div class="hero-text">
+      <h1 id="name-heading">Ciara McGlynn</h1>
+      <p class="hero-degree">Ph.D., Criminal Justice and Criminology</p>
+      <p class="hero-lead">I'm an applied researcher at Portland State University's Center for Public Service. My research examines treatment courts, pretrial justice, reentry, elections, and public service, using mixed methods, program evaluation, and policy analysis.</p>
+      <p class="hero-links"><a href="{{ '/writing/' | relative_url }}">Read my writing</a><a href="{{ '/cv/' | relative_url }}">View my CV</a></p>
     </div>
+    <div class="portrait-frame">
+      <img src="{{ '/images/headshot.jpg' | relative_url }}" alt="Portrait of Ciara McGlynn, smiling, in front of a light textured wall" width="600" height="750">
+    </div>
+  </div>
+  <div class="glance">
+    <dl class="wrap">
+      <div class="glance-item"><dt>Currently</dt><dd>Senior Research Assistant, Center for Public Service, Portland State University</dd></div>
+      <div class="glance-item"><dt>Education</dt><dd>Ph.D. in Criminal Justice and Criminology, Washington State University, 2026</dd></div>
+      <div class="glance-item"><dt>Dissertation</dt><dd><em>Navigating Recovery: A National Evaluation of Phase Use in Adult Treatment Courts</em></dd></div>
+    </dl>
+  </div>
 </section>
 
-						<section id="education" class="main">
-    <header class="major">
-        <h2>Education</h2>
-    </header>
-    <ul>
-        <li style="margin-bottom: 0.5em;">
-            <strong>Ph.D. in Criminal Justice and Criminology</strong>, Washington State University (Expected 2026)<br />
-           Dissertation: <em>Navigating Recovery: A National Evaluation of Phase Use in AdultTreatment Courts</em>
-        </li>
-        <li style="margin-bottom: 0.5em;">
-            <strong>M.S. in Criminology and Criminal Justice</strong>, Portland State University (2020)<br />
-            Thesis: <em> Identifying Defendant Typologies of Failure to Appear</em>
-        </li>
-        <li>
-            <strong>B.A. in Criminal Justice</strong>, Gonzaga University (2017)
-        </li>
+<section class="section interests" aria-labelledby="interests-heading">
+  <div class="wrap">
+    <h2 class="section-title" id="interests-heading">Research Interests</h2>
+    <ol class="list">
+      <li class="interest">
+        <span class="interest-num" style="color: #721F81" aria-hidden="true">01</span>
+        <div class="interest-body">
+          <h3>Treatment Courts</h3>
+          <div class="interest-text">
+            <p>How treatment courts structure phases and progression, and what that means for participants' recovery. The focus of my dissertation and ongoing work with All Rise.</p>
+            <p class="related">Related: "Thirty-Five Years of Phase Progression" (2026); Whatcom County Drug Court Program Review (2024)</p>
+          </div>
+        </div>
+      </li>
+      <li class="interest">
+        <span class="interest-num" style="color: #9B2C7E" aria-hidden="true">02</span>
+        <div class="interest-body">
+          <h3>Pretrial Justice</h3>
+          <div class="interest-text">
+            <p>Who misses court and why, and how pretrial release decisions and monetary conditions relate to failure to appear.</p>
+            <p class="related">Related: "Exploring Court No-Shows," <em>Journal of Crime and Justice</em> (2025)</p>
+          </div>
+        </div>
+      </li>
+      <li class="interest">
+        <span class="interest-num" style="color: #B73779" aria-hidden="true">03</span>
+        <div class="interest-body">
+          <h3>Corrections &amp; Reentry</h3>
+          <div class="interest-text">
+            <p>How social supports like visitation and peer mentoring shape misconduct, recidivism, and success after release.</p>
+            <p class="related">Related: work in progress on visitation and on a structured peer mentoring program</p>
+          </div>
+        </div>
+      </li>
+      <li class="interest">
+        <span class="interest-num" style="color: #C2364F" aria-hidden="true">04</span>
+        <div class="interest-body">
+          <h3>Elections</h3>
+          <div class="interest-text">
+            <p>How local election officials experience their work, and what shapes public confidence in elections.</p>
+            <p class="related">Related: the Local Election Official (LEO) Survey with the Elections &amp; Voting Information Center; "EVIC LEO Survey Over Time: Job Satisfaction, 2019–2024" (2026)</p>
+          </div>
+        </div>
+      </li>
+      <li class="interest">
+        <span class="interest-num" style="color: #C24A28" aria-hidden="true">05</span>
+        <div class="interest-body">
+          <h3>Public Service</h3>
+          <div class="interest-text">
+            <p>Applied research with state agencies on emergency mass care planning, transportation safety, and community engagement.</p>
+            <p class="related">Related: Resilience Hubs &amp; Networks evaluation for the Oregon Department of Human Services (2025); ODOT-TSO Community Engagement Plan (2025)</p>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="writing-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 id="writing-heading">Recent Writing</h2>
+        <p class="section-desc">Notes on research, policy, and practice.</p>
+      </div>
+      <a class="text-link text-link-target" href="{{ '/writing/' | relative_url }}">All writing</a>
+    </div>
+    <ul class="list">
+      {% for post in site.posts limit: 3 %}
+      {% assign topic = site.data.topics | where: "name", post.topic | first %}
+      <li>
+        <a class="post-row" href="{{ post.url | relative_url }}">
+          <span class="post-row-text">
+            <span class="post-meta">{% if post.topic %}<span class="topic-label" style="color: {{ topic.color | default: '#721F81' }}">{{ post.topic }}</span> &middot; {% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></span>
+            <span class="post-row-title">{{ post.title }}</span>
+            {% if post.description %}<span class="post-row-summary">{{ post.description }}</span>{% endif %}
+          </span>
+          <span class="post-row-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </li>
+      {% else %}
+      <li class="empty-row"><p>The first posts are on the way. In the meantime, my recent publications are below.</p></li>
+      {% endfor %}
     </ul>
+  </div>
 </section>
 
-						<section id="projects" class="main">
-								<header class="major">
-									<h2>Current Projects</h2>
-								</header>
-								
-								<h4>Criminal Justice</h4>
-								<ul>
-									<li><strong>Treatment Courts:</strong> Evaluation of phase use across adult treatment drug courts in the US</li>
-									<li><strong>Pretrial Justice:</strong> Examining the relationship between failure to appear and monetary release in Oregon</li>
-									<li><strong>Social Supports:</strong> Examining the effect of visitation on recidivism and misconduct for incarcerated individuals</li>
-								</ul>
-
-								<h4>Public Sector</h4>
-								<ul>
-									<li><strong>Elections:</strong> Survey of local election officials and examination of public confidence in elections</li>
-									<li><strong>Mass Care Planning:</strong> Evaluation and technical assistance for the Oregon Department of Human Services</li>
-									<li><strong>Public Engagement:</strong> Developing strategic frameworks and engagement plans for the Oregon Department of Transportation's Transportation Safety Office</li>
-								</ul>
-							</section>
-
-						<section id="publications" class="main">
-								<header class="major">
-									<h2>Publications & Applied Research</h2>
-								</header>
-
-								<h4>Journal Publications</h4>
-								<ul>
-									<li>McGlynn, C., Campbell, C. M., and Henderson, K. (2025). “Exploring Court No-Shows: Identifying Typologies of Failure to Appear.” <em>Journal of Crime and Justice</em>. <a href="http://dx.doi.org/10.1080/0735648X.2025.2581976" target="_blank">http://dx.doi.org/10.1080/0735648X.2025.2581976</a></li>
-									<li>Hemmens, C., McGlynn, C., and Shaw, K. (2025). "Recent Legal Developments: Criminal Justice Decisions of the U.S. Supreme Court." <em>Criminal Justice Review</em>. <a href="https://doi.org/10.1177/07340168251313740" target="_blank">https://doi.org/10.1177/07340168251313740</a></li>
-									<li>Hemmens, C., McGlynn, C., and McMillin, M. (2024). "Criminal Justice Decisions of the United States Supreme Court, 2022 Term." <em>Criminal Justice Review</em>. <a href="https://doi.org/10.1177/073401682312040" target="_blank">https://doi.org/10.1177/073401682312040</a></li>
-									<li>Mei, X., Kowalski, M. A., Reddy, L., McGlynn, C., Stohr, M. K., Hemmens, C., and Li, J. (2024). "The Deleterious Health Consequences of COVID in United States Prisons." <em>American Journal of Criminal Justice</em>. <a href="https://doi.org/10.1007/s12103-024-09758-8" target="_blank">https://doi.org/10.1007/s12103-024-09758-8</a></li>
-								</ul>
-
-								<h4>Select Applied Research</h4>
-								<ul>
-									<li>McGlynn, C. (August 2025). “<a href="https://www.courts.wa.gov/caseload/dashboard/v4/student-briefs/pdf/StudentBrief_McGlynn_ACountyLevelAnalysisofJuvenileJusticeSystemInvolvementandSchoolAttendance_2025.pdf" target="_blank">A County-Level Analysis of Juvenile Justice System Involvement and School Attendance.</a>” Prepared for the <em>Washington State Center for Court Research, Administrative Office of the Courts</em>.</li>
-									<li>McGlynn, C. (August 2025). “<a href="https://www.courts.wa.gov/caseload/dashboard/v4/student-briefs/pdf/StudentBrief_McGlynn_JuvenileJusticeSystemInvolvementAndSchoolExclusionaryDiscipline_2025.pdf" target="_blank">Juvenile Justice System Involvement and School Exclusionary Discipline: A County-Level Analysis.</a>” Prepared for the <em>Washington State Center for Court Research, Administrative Office of the Courts</em>.</li>
-									<li>Hoard, S., Mueller, D., Franklin, T., Sanders, C., McGlynn, C., Ruiz, S., Greer, E., and Wood, A. (December 2024). “<a href="https://www.researchgate.net/publication/388681490_Improving_Older_Driver_Safety_ESHB_1125_Feasibility_Study" target="_blank">Improving Older Driver Safety: ESHB 1125 Feasibility Study.</a>” Prepared for the <em>Washington State Department of Licensing</em>.</li>
-									<li>Hoard, S., Mueller, D., Franklin, T., Sanders, C., McGlynn, C., Ruiz, S., Greer, E., and Wood, A. (June 2024). “<a href="https://www.researchgate.net/publication/388681294_Improving_Young_Driver_Safety_ESSB_5583_Feasibility_Study" target="_blank">Improving Young Driver Safety (ESSB 5583) Feasibility Study.</a>” Prepared for the <em>Washington State Department of Licensing</em>.</li>
-									<li>McGlynn, C. and Meize-Bowers, M. (January 2024). “<a href="https://www.courts.wa.gov/tc/pdf/ReviewHighlightsWhatcomARC.pdf" target="_blank">Whatcom County Drug Court Program Review.</a>” Prepared for the <em>Whatcom County Adult Recovery Court on behalf of the Washington State Center for Court Research, Administrative Office of the Courts.</em></li>
-								</ul>
-							</section>
-
-						<section id="presentations" class="main">
-								<header class="major">
-									<h2>Recent Presentations</h2>
-								</header>
-								<ul>
-									<li>McGlynn, C. and Van Wormer, J. (2026). “Structuring for Success: Aligning Phase Advancement with Best Practices.” <em>Workshop Session for treatment court practitioners at the annual RISE conference (All Rise), in Nashville, Tennessee. (Accepted, Forthcoming)</em></li>
-									<li>McGlynn, C. and Kowalski, M. (2026). “Social Support and Reentry: Analyzing the Effect of Visitation on Post-Release Success.” <em>Paper presentation at the annual meeting of the Academy of Criminal Justice Sciences, in Philadelphia, Pennsylvania.</em></li>
-									<li>McGlynn, C. (2025). “Courting Change: Examining Pretrial Release and Failure to Appear in Oregon’s Justice System.” <em>Paper presentation at the annual meeting of the Western Society of Criminology in Seattle, Washington.</em></li>
-									<li>McGlynn, C. (2024). “Stepping Stones to Success: A National Review of Drug Court Phase Use.” <em>Paper presentation at the annual meeting of the American Society of Criminology in San Francisco, California.</em></li>
-								</ul>
-							</section>
-
-					<section id="teaching" class="main">
-    <header class="major">
-        <h2>Teaching Experience</h2>
-    </header>
-    
-    <h4><strong>Washington State University, Department of Criminal Justice and Criminology</strong></h4>
-    <ul>
-<li>CRM_J 101: Administration of Criminal Justice (2022)</li>
-<li>CRM_J 320: Criminal Law (2023)</li>
-<li>CRM_J 365 / SOC 367: Juvenile Justice and Corrections (2022/2023/2024)</li>
-<li>CRM_J 380: Criminal Courts in America (2022/2024)</li>
-<li>CRM_J 400: Special Topics, White-Collar Crime (2024)</li>
-<li>CRM_J 450: Ethical Issues in Criminal Justice (2023)</li>    </ul>
-
-</section>
-
-<section id="awards" class="main">
-    <header class="major">
-        <h2>Awards & Honors</h2>
-    </header>
-    
-    <ul>
-        <li style="margin-bottom: 0.5em;">
-            <strong>Outstanding Ph.D. Student Instructor</strong><br />
-            Awarded by the Criminal Justice and Criminology Department faculty <br />
-	<em>Washington State University</em>, 2023/2024/2025
-        </li>
-        <li style="margin-bottom: 0.5em;">
-            <strong>Outstanding Criminal Justice Graduate Student Instructor</strong><br />
-            Awarded by the Criminal Justice and Criminology undergraduate students<br /> 		<em>Washington State University</em>, 2024
-        </li>
-        <li style="margin-bottom: 0;">
-            <strong>ACJS Doctoral Summit Fellow</strong><br />
-            <em>Academy of Criminal Justice Sciences</em>, 2024
-        </li>
-	<li style="margin-bottom: 0;">
-            <strong>Graduate Student Summer Research Stipend</strong><br />
-            <em>Washington State University</em>, 2023
-        </li>
-	<li style="margin-bottom: 0;">
-            <strong>Herbert L. Eastlick Distinguished Graduate Recruitment Fellowship</strong><br />
-            <em>Washington State University</em>, 2021 through 2024
-        </li>
-	<li style="margin-bottom: 0;">
-            <strong>College of Urban and Public Affairs Academic Achievement Award</strong><br />
-            <em>Portland State University</em>, 2020
-        </li>
+<section class="section" aria-labelledby="pubs-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 id="pubs-heading">Recent Publications</h2>
+        <p class="section-desc">Peer-reviewed articles and applied research reports.</p>
+      </div>
+      <a class="text-link text-link-target" href="{{ '/cv/#publications' | relative_url }}">Full list on my CV</a>
+    </div>
+    <ul class="list">
+      <li><a class="pub-row" href="https://allrise.org/wp-content/uploads/2026/12/Journal-for-Advancing-Justice-Volume-VI_final2.pdf">
+        <span class="pub-year">2026</span>
+        <span><span class="pub-title">Thirty-Five Years of Phase Progression: Assessing the Evolution and Current Landscape of Treatment Court Structures</span><span class="pub-venue"><em>Journal for Advancing Justice</em></span></span>
+        <span class="pub-arrow" aria-hidden="true">&#8599;</span>
+      </a></li>
+      <li><a class="pub-row" href="https://doi.org/10.1080/26408066.2026.2773503">
+        <span class="pub-year">2026</span>
+        <span><span class="pub-title">Community Engagement, Abstinence as a Distal Goal, and Reenvisioning Phases: The Next Era of Treatment Courts</span><span class="pub-venue">With Gallagher, Marlowe, and colleagues &middot; <em>Journal of Evidence-Based Social Work</em></span></span>
+        <span class="pub-arrow" aria-hidden="true">&#8599;</span>
+      </a></li>
+      <li><a class="pub-row" href="http://dx.doi.org/10.1080/0735648X.2025.2581976">
+        <span class="pub-year">2025</span>
+        <span><span class="pub-title">Exploring Court No-Shows: Identifying Typologies of Failure to Appear</span><span class="pub-venue">With Campbell and Henderson &middot; <em>Journal of Crime and Justice</em></span></span>
+        <span class="pub-arrow" aria-hidden="true">&#8599;</span>
+      </a></li>
+      <li><a class="pub-row" href="https://www.courts.wa.gov/caseload/dashboard/v4/student-briefs/pdf/StudentBrief_McGlynn_ACountyLevelAnalysisofJuvenileJusticeSystemInvolvementandSchoolAttendance_2025.pdf">
+        <span class="pub-year">2025</span>
+        <span><span class="pub-title">A County-Level Analysis of Juvenile Justice System Involvement and School Attendance</span><span class="pub-venue">Policy brief &middot; Washington State Center for Court Research</span></span>
+        <span class="pub-arrow" aria-hidden="true">&#8599;</span>
+      </a></li>
     </ul>
+  </div>
 </section>
 
-</div>
-
-				<footer id="footer">
-    <section>
-        <h2>Connect</h2>
-        <ul class="icons" style="font-size: 1.75em;">
-            <li><a href="https://www.researchgate.net/profile/Ciara-Mcglynn-5" class="icon brands fa-researchgate" target="_blank"><span class="label">ResearchGate</span></a></li>
-            <li><a href="https://www.linkedin.com/in/ciara-m-mcglynn" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
-            <li><a href="https://orcid.org/0009-0005-6522-3971" class="icon brands fa-orcid" target="_blank"><span class="label">ORCID</span></a></li>
-            <li><a href="https://scholar.google.com/citations?user=38deqkcAAAAJ&hl=en" class="icon solid fa-graduation-cap" target="_blank"><span class="label">Google Scholar</span></a></li>
-            <li><a href="https://bsky.app/profile/ciaramcglynn.bsky.social" class="icon solid fa-cloud" target="_blank"><span class="label">Bluesky</span></a></li>
-            <li><a href="https://x.com/Ciara_M_McGlynn" class="icon brands fa-twitter" target="_blank"><span class="label">Twitter</span></a></li>
-            <li><a href="mailto:cmcglynn@pdx.edu" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+<section class="section about" aria-labelledby="about-heading">
+  <div class="wrap">
+    <div class="about-photo">
+      <img src="{{ '/images/whiskey.jpg' | relative_url }}" alt="Ciara sitting on the grass with her dog Whiskey outside a Washington State University building" width="800" height="800" loading="lazy">
+    </div>
+    <div class="about-text">
+      <h2 id="about-heading">About</h2>
+      <p>I earned my B.A. at Gonzaga University and my M.S. at Portland State University, where my thesis was a cluster analysis of failure to appear for court. My Ph.D. at Washington State University followed treatment courts instead, with a dissertation evaluating how adult treatment courts nationwide use phases to structure recovery.</p>
+      <p>I also love teaching, and have taught criminology and criminal justice courses at both Washington State University and Portland State University. <a class="text-link" href="{{ '/cv/#teaching' | relative_url }}">See the courses I've taught</a>.</p>
+      <p>I live in Portland with my dog, Whiskey. Having been present for every academic milestone from my Master's program through my Ph.D., it feels only right to include him here.</p>
+      <div class="contact" id="contact">
+        <h3>Contact</h3>
+        <p class="contact-email"><a class="text-link" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+        <ul class="profile-links">
+          {% for profile in site.profiles %}<li><a href="{{ profile.url }}">{{ profile.name }} <span aria-hidden="true">&#8599;</span></a></li>
+          {% endfor %}
         </ul>
-    </section>
-    <p class="copyright">&copy; Ciara McGlynn. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-</footer>
-
-			</div>
-
-		<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-
-	</body>
-</html>
+      </div>
+    </div>
+  </div>
+</section>

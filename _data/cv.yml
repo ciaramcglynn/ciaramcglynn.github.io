@@ -1,0 +1,299 @@
+# Ciara McGlynn's CV, as shown on the CV page of the website.
+# To update the website CV, edit the entries below and save. Each entry starts with a dash (-).
+# Tips:
+#   - Keep the same spacing (two spaces per indent level).
+#   - Put *asterisks* around a journal or book title to make it italic.
+#   - "McGlynn, C." is bolded automatically in author lists.
+#   - Add "url" and "label" (like DOI or PDF) to show a link after an entry.
+#   - Newest entries go at the top of each list.
+# Remember to also replace McGlynn_CV.pdf when you update your full CV.
+
+updated: December 2026
+title_line: Senior Research Assistant, Center for Public Service, Hatfield School of Government, Portland State University
+education:
+- year: '2026'
+  title: Ph.D., Criminal Justice and Criminology, Washington State University
+  detail: 'Dissertation: *Navigating Recovery: A National Evaluation of Phase Use in Adult Treatment Courts*'
+- year: '2020'
+  title: M.S., Criminology and Criminal Justice, Portland State University
+  detail: 'Thesis: *Identifying Defendant Typologies of Failure to Appear*'
+- year: '2017'
+  title: B.A., Criminal Justice, Gonzaga University
+  detail: Minors in Sociology and Psychology
+experience:
+- years: 2025–now
+  title: Senior Research Assistant
+  org: Center for Public Service, Portland State University
+  bullets:
+  - Coordinates research activities and project workflows across a team of faculty, graduate assistants, and external partners. Provides technical assistance and maintains ongoing communication with state and community partners.
+  - Conducts qualitative and quantitative data analysis and manages datasets to support final evaluation reports and implementation plans.
+  - Assists with activities of the Elections & Voting Information Center (EVIC), including the yearly Local Election Official (LEO) Survey.
+- years: 2025–now
+  title: Contractor
+  org: All Rise
+  bullets:
+  - Reviews and synthesizes research to inform policy and practice guidelines across a variety of projects.
+- years: '2025'
+  title: Contractor
+  org: Washington State Center for Court Research, Administrative Office of the Courts
+  bullets:
+  - Developed research questions and conducted analyses on juvenile justice system involvement using the WSCCR Juvenile Justice Dashboards.
+  - Produced policy briefs on school attendance and exclusionary discipline for practitioners and policymakers.
+- years: 2021–2024
+  title: Graduate Teaching Assistant
+  org: Department of Criminal Justice and Criminology, Washington State University
+  bullets:
+  - Served as Instructor of Record for several undergraduate courses, managing syllabus design, lecture delivery, and student assessment.
+  - Provided academic mentorship across introductory and upper-division criminal justice topics.
+- years: 2023–2024
+  title: Graduate Student Researcher
+  org: Division of Governmental Studies and Services, Washington State University
+  bullets:
+  - Performed qualitative coding and analysis in ATLAS.ti across evaluations of international microloan programs, statewide voting perspectives, and legislative driver safety studies.
+  - Co-authored technical reports and drafted policy recommendations for Washington State Department of Licensing feasibility studies.
+- years: '2023'
+  title: Graduate Student Researcher
+  org: Washington State Center for Court Research, Administrative Office of the Courts
+  bullets:
+  - Served as lead researcher for a program review of a Washington drug court, overseeing data management and process evaluation.
+  - Presented findings to the judge and multidisciplinary court team to support program improvement.
+- years: 2022–2023
+  title: Contractor
+  org: All Rise (formerly the National Association of Drug Court Professionals)
+  bullets:
+  - Co-authored guidelines for family engagement in treatment courts based on a synthesis of existing literature.
+  - Supported a national equity and inclusion toolkit, a crosswalk of juvenile drug court assessments, and analysis of national adult treatment court survey data.
+- years: 2020–2023
+  title: Research Assistant
+  org: Criminal Justice Policy Research Institute
+  bullets:
+  - Supported statewide evaluations of Oregon's pretrial practices, drug policies, and Justice Reinvestment initiatives through qualitative data management and analysis.
+- years: 2019–2020
+  title: EPICS Coder
+  org: Oregon Department of Corrections, Correctional and Case Management
+  bullets:
+  - Supported adaptation and implementation of the EPICS model, coding interactions and giving fidelity feedback to correctional counselors.
+publications:
+- year: '2026'
+  text: 'Gallagher, J. R., Marlowe, D. B., McGlynn, C., DeVall, K., Seitz, J., Smith, G., Ligon, C., and Rainey, E. Community Engagement, Abstinence as a Distal Goal, and Reenvisioning Phases: The Next Era of Treatment Courts. *Journal of Evidence-Based Social Work*, 1–22.'
+  url: https://doi.org/10.1080/26408066.2026.2773503
+  label: DOI
+- year: '2026'
+  text: 'McGlynn, C. Thirty-Five Years of Phase Progression: Assessing the Evolution and Current Landscape of Treatment Court Structures. *Journal for Advancing Justice*, VI, 89–107.'
+  url: https://allrise.org/wp-content/uploads/2026/12/Journal-for-Advancing-Justice-Volume-VI_final2.pdf
+  label: PDF
+- year: '2025'
+  text: 'McGlynn, C., Campbell, C. M., and Henderson, K. Exploring Court No-Shows: Identifying Typologies of Failure to Appear. *Journal of Crime and Justice*, 1–24.'
+  url: http://dx.doi.org/10.1080/0735648X.2025.2581976
+  label: DOI
+- year: '2025'
+  text: 'Hemmens, C., McGlynn, C., and Shaw, K. Recent Legal Developments: Criminal Justice Decisions of the United States Supreme Court, 2023 Term. *Criminal Justice Review*, 50(4), 377–390.'
+  url: https://doi.org/10.1177/07340168251313740
+  label: DOI
+- year: '2024'
+  text: Hemmens, C., McGlynn, C., and McMillin, M. Criminal Justice Decisions of the United States Supreme Court, 2022 Term. *Criminal Justice Review*, 49(1), 5–14.
+  url: https://doi.org/10.1177/073401682312040
+  label: DOI
+- year: '2024'
+  text: Mei, X., Kowalski, M. A., Reddy, L., McGlynn, C., Stohr, M. K., Hemmens, C., and Li, J. The Deleterious Health Consequences of COVID in United States Prisons. *American Journal of Criminal Justice*, 49, 435–461.
+  url: https://doi.org/10.1007/s12103-024-09758-8
+  label: DOI
+in_progress:
+- text: 'Campbell, C. M., Labrecque, R. M., McGlynn, C., and Cortina, H. G. “Peer Mentors and Reentry: A Quasi-Experimental Evaluation of a Structured Pre- and Post-Release Mentoring Program.”'
+- text: 'McGlynn, C. “Courting Change: Examining Pretrial Release and Failure to Appear in Oregon’s Justice System.”'
+applied:
+- date: Oct 2025
+  text: Banyan, M., McGlynn, C., Dutta, A., and Peter, C. “ODOT-TSO Community Engagement Plan.” Prepared for the Oregon Department of Transportation, Transportation Safety Office.
+- date: Oct 2025
+  text: 'McGlynn, C., Banyan, M., Dutta, A., and Goldman, M. “Best Practices in Public Participation and Engagement: A Review for ODOT-TSO.” Prepared for the Oregon Department of Transportation, Transportation Safety Office.'
+- date: Aug 2025
+  text: McGlynn, C. “A County-Level Analysis of Juvenile Justice System Involvement and School Attendance.” Prepared for the Washington State Center for Court Research, Administrative Office of the Courts.
+  url: https://www.courts.wa.gov/caseload/dashboard/v4/student-briefs/pdf/StudentBrief_McGlynn_ACountyLevelAnalysisofJuvenileJusticeSystemInvolvementandSchoolAttendance_2025.pdf
+  label: PDF
+- date: Aug 2025
+  text: 'McGlynn, C. “Juvenile Justice System Involvement and School Exclusionary Discipline: A County-Level Analysis.” Prepared for the Washington State Center for Court Research, Administrative Office of the Courts.'
+  url: https://www.courts.wa.gov/caseload/dashboard/v4/student-briefs/pdf/StudentBrief_McGlynn_JuvenileJusticeSystemInvolvementAndSchoolExclusionaryDiscipline_2025.pdf
+  label: PDF
+- date: Jun 2025
+  text: Manson, P., McGlynn, C., Metzler, J., Asare, R., and Wells, J. “Resilience Hubs & Networks Evaluation Report 2024–2025.” Prepared for the Oregon Department of Human Services, Office of Resilience and Emergency Management.
+- date: Jun 2025
+  text: 'McGlynn, C., Manson, P., Perez, R., and Asare, R. “Mass Care Technical Assistance: County and Tribal Plan Review.” Prepared for the Oregon Department of Human Services, Office of Resilience and Emergency Management.'
+- date: Jun 2025
+  text: 'McGlynn, C., Manson, P., and Perez, R. “Mass Care Technical Assistance: Pilot County Planning.” Prepared for the Oregon Department of Human Services, Office of Resilience and Emergency Management.'
+- date: Dec 2024
+  text: Hoard, S., Mueller, D., Franklin, T., Sanders, C., McGlynn, C., Ruiz, S., Greer, E., and Wood, A. “Improving Older Driver Safety (ESHB 1125) Feasibility Study.” Prepared for the Washington State Department of Licensing.
+  url: https://www.researchgate.net/publication/388681490_Improving_Older_Driver_Safety_ESHB_1125_Feasibility_Study
+  label: Link
+- date: Jul 2024
+  text: 'McGlynn, C., Hansen, D., and Higgins, L. “DREAM Team: Ripple Effects Mapping Overview of Findings.” Prepared for Prevent Together: Battle Ground Prevention Alliance.'
+- date: Jun 2024
+  text: Hoard, S., Mueller, D., Franklin, T., Sanders, C., McGlynn, C., Ruiz, S., Greer, E., and Wood, A. “Improving Young Driver Safety (ESSB 5583) Feasibility Study.” Prepared for the Washington State Department of Licensing.
+  url: https://www.researchgate.net/publication/388681294_Improving_Young_Driver_Safety_ESSB_5583_Feasibility_Study
+  label: Link
+- date: Jan 2024
+  text: McGlynn, C. and Meize-Bowers, M. “Whatcom County Drug Court Program Review.” Prepared for Whatcom County Adult Recovery Court on behalf of the Washington State Center for Court Research.
+  url: https://www.courts.wa.gov/tc/pdf/ReviewHighlightsWhatcomARC.pdf
+  label: PDF
+- date: Jan 2024
+  text: 'McGlynn, C., Hoard, S., and Gromko, A. “Growing Opportunities: An Evaluation of the Rotary International Greenhouse Garden Microloan Program in Dajabón, Dominican Republic.” Prepared for Rotary International.'
+- date: Sep 2023
+  text: McGlynn, C. and McMillin, M. “Guidelines for Family Engagement in Treatment Courts.” Prepared for All Rise.
+- date: Aug 2023
+  text: 'Hoard, S., Franklin, T., Dalton, C., Greer, E., Kyei-Boadu, N., and McGlynn, C. “Assessing Statewide Perspectives: A Mixed Methods Evaluation of External Organizations’ Perceptions about the League of Women Voters of Washington State.” Prepared for the League of Women Voters of Washington State.'
+presentations:
+- year: '2026'
+  text: McGlynn, C. “Just a Phase? Expert Perspectives on Treatment Court Policy and Practice.” American Society of Criminology, Chicago, IL.
+- year: '2026'
+  text: 'McGlynn, C., Manson, P., and Gronke, P. “EVIC LEO Survey Over Time: Job Satisfaction, 2019–2024.” Poster, Election Center, Kansas City, MO.'
+- year: '2026'
+  text: 'McGlynn, C. and Van Wormer, J. “Structuring for Success: Aligning Phase Advancement with Best Practices.” Workshop, RISE conference (All Rise), Nashville, TN.'
+- year: '2026'
+  text: 'McGlynn, C. and Kowalski, M. “Social Support and Reentry: Analyzing the Effect of Visitation on Post-Release Success.” Academy of Criminal Justice Sciences, Philadelphia, PA.'
+- year: '2026'
+  text: 'Kowalski, M. and McGlynn, C. “Visitation and In-Prison Misconduct: An Analysis from One State.” Academy of Criminal Justice Sciences, Philadelphia, PA.'
+- year: '2025'
+  text: 'Hsieh, M., McGlynn, C., Woo, Y., Hafoka, M., Hemmens, C., and Stohr, M. K. “A Statutory Epitome: Probation Officer Roles in the Past Thirty Years.” Academy of Criminal Justice Sciences, Denver, CO.'
+- year: '2025'
+  text: 'LaBerge, A. and McGlynn, C. “Teaching as a Graduate Student: Hosted by Grad Students, For Grad Students.” Roundtable, Academy of Criminal Justice Sciences, Denver, CO.'
+- year: '2025'
+  text: 'McGlynn, C. “Courting Change: Examining Pretrial Release and Failure to Appear in Oregon’s Justice System.” Western Society of Criminology, Seattle, WA.'
+- year: '2025'
+  text: 'Amundson, B., Wargo, H., and McGlynn, C. “The Legal Landscape of Pretrial Release: A Statutory Analysis.” Western Society of Criminology, Seattle, WA.'
+- year: '2024'
+  text: 'McGlynn, C. “Stepping Stones to Success: A National Review of Drug Court Phase Use.” American Society of Criminology, San Francisco, CA.'
+- year: '2024'
+  text: 'McGlynn, C. “Who is Ready?: Rethinking Treatment Court Phases.” Academy of Criminal Justice Sciences, Chicago, IL.'
+- year: '2024'
+  text: 'McGlynn, C. “Continuous Improvement: An Individual Drug Court Program Review.” Western Society of Criminology, Long Beach, CA.'
+- year: '2023'
+  text: McGlynn, C. and McMillin, M. “The Supreme Court in 2023.” Western Association for Criminal Justice, Spokane, WA.
+- year: '2023'
+  text: 'McGlynn, C. “The Cost of Appearance: Examining the Relationship Between Bond Amount and Failure to Appear.” Western Society of Criminology, Vancouver, B.C.'
+- year: '2022'
+  text: 'McGlynn, C., Hsieh, M., Hafoka, M., Woo, Y., Hemmens, C., and Stohr, M. K. “Juvenile Probation Officer Roles: A Statutory Analysis.” American Society of Criminology, Atlanta, GA.'
+- year: '2021'
+  text: 'McGlynn, C., Campbell, C. M., Henderson, K., and Renauer, B. “Who Doesn’t Show-Up for Court?: Identifying Defendant Typologies of Failure to Appear.” American Society of Criminology, Chicago, IL.'
+- year: '2020'
+  text: 'McGlynn, C. “Who Doesn’t Show Up for Court?: Identifying Defendant Typologies of Failure to Appear.” ASC Division on Corrections and Sentencing Student Spotlight, Criminology Consortium (virtual).'
+teaching:
+  instructor:
+  - school: Portland State University
+    courses:
+    - code: CCJ 345
+      title: Human Behavior and the Law
+      years: '2026'
+    - code: CCJ 375
+      title: Global Crime and Justice
+      years: '2026'
+  - school: Washington State University
+    courses:
+    - code: CRM_J 101
+      title: Administration of Criminal Justice
+      years: '2022'
+    - code: CRM_J 320
+      title: Criminal Law
+      years: '2023'
+    - code: CRM_J 365 / SOC 367
+      title: Juvenile Justice and Corrections
+      years: 2022, 2023, 2024
+    - code: CRM_J 380
+      title: Criminal Courts in America
+      years: 2022, 2024, 2026
+    - code: CRM_J 400
+      title: 'Special Topics: White-Collar Crime'
+      years: '2024'
+    - code: CRM_J 450
+      title: Ethical Issues in Criminal Justice
+      years: '2023'
+  assistant:
+  - school: Washington State University
+    courses:
+    - code: CRM_J 201
+      title: Introduction to Criminological Theory
+      years: '2022'
+    - code: CRM_J 205
+      title: Realizing Justice in a Multicultural Society
+      years: '2021'
+  - school: Portland State University
+    courses:
+    - code: CCJ 310
+      title: American Courts
+      years: 2019, 2020
+    - code: CCJ 320
+      title: Theories of Crime and Justice
+      years: '2019'
+    - code: CCJ 330
+      title: Crime Control Strategies
+      years: 2019, 2020
+    - code: CCJ 370
+      title: Women, Crime and Justice
+      years: 2019, 2020
+    - code: CCJ 410
+      title: Courts, Prosecution and Justice
+      years: '2020'
+    - code: CCJ 410
+      title: Crimes of the Powerful
+      years: 2019, 2020
+    - code: CCJ 420
+      title: Criminal Law and Legal Reasoning
+      years: 2019, 2020
+    - code: USP 313
+      title: Urban Environmental Issues
+      years: '2018'
+awards:
+- year: '2026'
+  title: OAA-AAUP Faculty Conference Fund Award
+  detail: Office of Academic Affairs, Portland State University
+- year: 2023–2025
+  title: Outstanding Ph.D. Student Instructor
+  detail: Awarded by the Criminal Justice and Criminology Department faculty, Washington State University
+- year: '2024'
+  title: ACJS Doctoral Summit Fellow
+  detail: Academy of Criminal Justice Sciences
+- year: '2024'
+  title: Outstanding Criminal Justice Graduate Student Instructor
+  detail: Awarded by Criminal Justice and Criminology undergraduate students, Washington State University
+- year: '2023'
+  title: Graduate Student Summer Research Stipend
+  detail: Washington State University
+- year: 2021–2024
+  title: Herbert L. Eastlick Distinguished Graduate Recruitment Fellowship
+  detail: Washington State University
+- year: '2020'
+  title: College of Urban and Public Affairs Academic Achievement Award
+  detail: Portland State University
+certifications:
+- year: '2025'
+  title: PSU InnovAIte Foundations
+  detail: Portland State University microcredential on generative AI in research and teaching
+- year: '2024'
+  title: Mental Health First Aid
+  detail: National Council for Mental Wellbeing
+service:
+- year: Reviewer
+  title: Manuscript reviews
+  detail: '*Journal of Criminal Justice*; Temple University Press, *The Study of Crime and Place: A Methods Handbook*'
+- year: 2023–2025
+  title: Graduate Student Association Treasurer
+  detail: Department of Criminal Justice and Criminology, Washington State University
+- year: 2022–2023
+  title: Graduate Student Association President
+  detail: Department of Criminal Justice and Criminology, Washington State University
+- year: 2021–2022
+  title: Graduate Student Association First-Year Representative
+  detail: Department of Criminal Justice and Criminology, Washington State University
+- year: 2019–2020
+  title: Pi Sigma Upsilon Event Planning and Community Outreach
+  detail: Department of Criminology and Criminal Justice, Portland State University
+memberships:
+- year: 2023–now
+  title: Academy of Criminal Justice Sciences (ACJS)
+  detail: Restorative and Community Justice Section; Teaching, Learning, and Scholarship Section
+- year: 2022–now
+  title: American Society of Criminology (ASC)
+- year: 2022–now
+  title: Western Society of Criminology
+- year: 2020–now
+  title: Phi Kappa Phi National Honor Society
+- year: 2019–now
+  title: Alpha Phi Sigma National Honor Society

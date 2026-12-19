@@ -1,0 +1,24 @@
+# Topics for posts on the Writing page.
+# Use one of these names, exactly as written, in a post's "topic:" line.
+# "color" is the text color for the topic label (checked for accessibility on white).
+# "bar" is the brighter underline color shown when the topic is selected.
+# To add a topic, copy a block and pick a color from the same sunset range.
+
+- name: Treatment Courts
+  color: "#721F81"
+  bar: "#721F81"
+- name: Pretrial Justice
+  color: "#B73779"
+  bar: "#B73779"
+- name: Elections
+  color: "#C2364F"
+  bar: "#E64A5E"
+- name: Reentry
+  color: "#C24A28"
+  bar: "#F7804F"
+- name: Methods
+  color: "#A3570F"
+  bar: "#FDB067"
+- name: Public Service
+  color: "#721F81"
+  bar: "#B73779"
